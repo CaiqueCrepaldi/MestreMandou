@@ -1,0 +1,9 @@
+evento:
+  max-jogadores: 100
+  contagem: 30
+
+arena:
+  world: world
+  x: -42
+  y: 63
+  z: 98

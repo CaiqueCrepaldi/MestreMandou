@@ -1,0 +1,19 @@
+name: MestreMandou
+version: 1.0
+main: br.com.mestremandou.MasterEventPlugin
+api-version: 1.20
+description: Evento do Mestre para 100 jogadores
+
+permissions:
+  mestremandou.mestre:
+    description: Permite criar e controlar eventos
+    default: op
+  mestremandou.jogar:
+    description: Permite participar de eventos
+    default: true
+
+commands:
+  evento:
+    description: Gerencia o evento do Mestre
+    usage: /evento <iniciar|entrar|comecar|encerrar|cancelar>
+    permission: mestremandou.jogar
